@@ -1,0 +1,14 @@
+F:\WiproAssignment\bin\Debug\net9.0\WiproAssignment.exe
+F:\WiproAssignment\bin\Debug\net9.0\WiproAssignment.deps.json
+F:\WiproAssignment\bin\Debug\net9.0\WiproAssignment.runtimeconfig.json
+F:\WiproAssignment\bin\Debug\net9.0\WiproAssignment.dll
+F:\WiproAssignment\bin\Debug\net9.0\WiproAssignment.pdb
+F:\WiproAssignment\obj\Debug\net9.0\WiproAssignment.GeneratedMSBuildEditorConfig.editorconfig
+F:\WiproAssignment\obj\Debug\net9.0\WiproAssignment.AssemblyInfoInputs.cache
+F:\WiproAssignment\obj\Debug\net9.0\WiproAssignment.AssemblyInfo.cs
+F:\WiproAssignment\obj\Debug\net9.0\WiproAssignment.csproj.CoreCompileInputs.cache
+F:\WiproAssignment\obj\Debug\net9.0\WiproAssignment.dll
+F:\WiproAssignment\obj\Debug\net9.0\refint\WiproAssignment.dll
+F:\WiproAssignment\obj\Debug\net9.0\WiproAssignment.pdb
+F:\WiproAssignment\obj\Debug\net9.0\WiproAssignment.genruntimeconfig.cache
+F:\WiproAssignment\obj\Debug\net9.0\ref\WiproAssignment.dll
